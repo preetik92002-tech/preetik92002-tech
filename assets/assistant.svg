@@ -106,7 +106,7 @@
   </g>
   <g class="b3">
     <rect x="330" y="172" width="400" height="40" rx="18" fill="#dcfce7"/>
-    <text x="350" y="197" class="msg">Scroll down to see the pinned work 👇</text>
+    <text x="350" y="197" class="msg">Tap a question below to chat with me 👇</text>
   </g>
   <g class="b4">
     <rect x="330" y="220" width="520" height="40" rx="18" fill="#fce7f3"/>

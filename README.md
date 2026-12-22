@@ -1,23 +1,54 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,40:302b63,75:7c3aed,100:22d3ee&height=230&section=header&text=Preeti%20Kumari&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20Engineer%20%E2%80%A2%20Deep%20Learning%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20LLMs&descAlignY=58&descSize=17" width="100%" alt="Preeti Kumari" />
+  <img src="./assets/hero.svg" width="100%" alt="Preeti Kumari, AI Engineer" />
 </p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=C4B5FD&center=true&vCenter=true&width=640&lines=AI+Engineer+%F0%9F%A7%A0;Deep+Learning+%E2%80%A2+Machine+Learning+%E2%80%A2+LLMs;Computer+Vision+%E2%80%A2+Agents+%E2%80%A2+Fine-tuning;Turning+models+into+things+that+help+people+%F0%9F%8C%B8" alt="typing" />
-</p>
-
-<p align="center">
-  <a href="#-pinned-projects"><img src="https://img.shields.io/badge/Projects-7c3aed?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="#-tech-stack"><img src="https://img.shields.io/badge/Stack-302b63?style=for-the-badge&logo=stackblitz&logoColor=white" /></a>
-  <a href="#-github-pulse"><img src="https://img.shields.io/badge/Stats-0e7490?style=for-the-badge&logo=githubactions&logoColor=white" /></a>
-  <a href="#-say-hello"><img src="https://img.shields.io/badge/Contact-db2777?style=for-the-badge&logo=maildotru&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=preetik92002-tech&label=views&color=7c3aed&style=for-the-badge" />
-</p>
-
-<br/>
 
 <p align="center">
   <img src="./assets/assistant.svg" width="100%" alt="Mochi, Preeti's GitHub assistant, saying hi" />
+</p>
+
+<p align="center"><b>🌱 Tap a question and Mochi will answer</b></p>
+
+<p align="center">
+  <a href="#-pinned-projects"><img src="./assets/ask-projects.svg" width="210" alt="Show me her projects" /></a>
+  <a href="#-tech-stack"><img src="./assets/ask-stack.svg" width="210" alt="What does she use?" /></a>
+  <a href="mailto:preetik92002@gmail.com?subject=Hi%20Preeti%2C%20let's%20work%20together"><img src="./assets/ask-hire.svg" width="210" alt="Can I work with her?" /></a>
+  <a href="https://github.com/preetik92002-tech/preetik92002-tech/issues/new?title=Hi%20Mochi!&body=Hi%20Mochi%20%F0%9F%8C%B1%2C%20my%20question%20for%20Preeti%20is%3A%20"><img src="./assets/ask-mochi.svg" width="210" alt="Ask Mochi something" /></a>
+</p>
+
+<details>
+<summary><b>🌱 Mochi, who is Preeti?</b></summary>
+<br/>
+
+> 🌱 **Mochi:** Preeti is an AI engineer. She trains deep learning and ML models, then turns them into apps people can use. Her favourite mix is computer vision, LLMs and agents.
+
+</details>
+
+<details>
+<summary><b>🌱 Mochi, what is she building right now?</b></summary>
+<br/>
+
+> 🌱 **Mochi:** She is fine-tuning small LLMs for cyber security, and building an agentic shopping copilot on AWS Bedrock. Peek at **cyber-slm** and **Shopping Copilot** below!
+
+</details>
+
+<details>
+<summary><b>🌱 Mochi, what is her coolest project?</b></summary>
+<br/>
+
+> 🌱 **Mochi:** I love **Fish Doctor** 🐟. It watches an aquarium video, tracks every fish with YOLOv8 + ByteTrack, and spots sick ones. **MedSono** 🩺 is a close second: live 3D anatomy on your own hand!
+
+</details>
+
+<details>
+<summary><b>🌱 Mochi, tell me a secret</b></summary>
+<br/>
+
+> 🌱 **Mochi:** She still debugs with `print()`. Shh, don't tell anyone 🤫
+
+</details>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=preetik92002-tech&label=visitors%20Mochi%20met&color=7c3aed&style=flat-square" />
 </p>
 
 <br/>
@@ -113,6 +144,4 @@ const preeti = {
   <a href="https://github.com/preetik92002-tech"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,25:7c3aed,60:302b63,100:0f0c29&height=130&section=footer" width="100%" />
-</p>
+<p align="center"><sub>🌱 Mochi says bye-bye! Thanks for visiting ✨</sub></p>
