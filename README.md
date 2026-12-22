@@ -1,189 +1,118 @@
-<!-- ============ HEADER ============ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:24243e&height=260&section=header&text=Preeti%20Kumari&fontSize=64&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Full%20Stack%20%E2%80%A2%20AI%20%E2%80%A2%20Healthcare%20%E2%80%A2%20Security&descAlignY=60&descSize=18" width="100%" alt="header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,40:302b63,75:7c3aed,100:22d3ee&height=230&section=header&text=Preeti%20Kumari&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20Engineer%20%E2%80%A2%20Deep%20Learning%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20LLMs&descAlignY=58&descSize=17" width="100%" alt="Preeti Kumari" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/preetik92002-tech">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=700&lines=%F0%9F%91%8B+Hi%2C+I'm+Preeti!;%E2%9A%9B%EF%B8%8F+React+%2B+Node.js+%2B+Python;%F0%9F%A4%96+Agents%2C+LangGraph+%26+LLM+fine-tuning;%F0%9F%A9%BA+Building+tech+for+healthcare;%E2%9C%A8+Let's+build+something+cool+together" alt="Typing SVG" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=C4B5FD&center=true&vCenter=true&width=640&lines=AI+Engineer+%F0%9F%A7%A0;Deep+Learning+%E2%80%A2+Machine+Learning+%E2%80%A2+LLMs;Computer+Vision+%E2%80%A2+Agents+%E2%80%A2+Fine-tuning;Turning+models+into+things+that+help+people+%F0%9F%8C%B8" alt="typing" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=preetik92002-tech&label=Profile%20Views&color=7c3aed&style=for-the-badge" alt="views" />
-  <img src="https://img.shields.io/github/followers/preetik92002-tech?style=for-the-badge&logo=github&color=302b63" alt="followers" />
-  <img src="https://img.shields.io/github/stars/preetik92002-tech?style=for-the-badge&logo=github&color=7c3aed" alt="stars" />
+  <a href="#-pinned-projects"><img src="https://img.shields.io/badge/Projects-7c3aed?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="#-tech-stack"><img src="https://img.shields.io/badge/Stack-302b63?style=for-the-badge&logo=stackblitz&logoColor=white" /></a>
+  <a href="#-github-pulse"><img src="https://img.shields.io/badge/Stats-0e7490?style=for-the-badge&logo=githubactions&logoColor=white" /></a>
+  <a href="#-say-hello"><img src="https://img.shields.io/badge/Contact-db2777?style=for-the-badge&logo=maildotru&logoColor=white" /></a>
+  <img src="https://komarev.com/ghpvc/?username=preetik92002-tech&label=views&color=7c3aed&style=for-the-badge" />
 </p>
+
+<br/>
 
 <p align="center">
-  <a href="#-featured-projects">Projects</a> ·
-  <a href="#-tech-universe">Stack</a> ·
-  <a href="#-github-stats">Stats</a> ·
-  <a href="#-lets-connect">Contact</a>
+  <img src="./assets/assistant.svg" width="100%" alt="Mochi, Preeti's GitHub assistant, saying hi" />
 </p>
 
----
+<br/>
 
-## 🧑‍🚀 About Me
+## 🌸 About Me
+
+<table>
+<tr>
+<td width="55%" valign="top">
 
 ```js
 const preeti = {
-  role: "Full Stack Developer",
-  builds: ["Healthcare apps", "AI agents", "Computer-vision tools", "Security projects"],
-  learning: ["System Design", "Cloud Architecture (AWS)", "LLM fine-tuning"],
-  askMeAbout: ["JavaScript", "React", "Node.js", "Python", "Anything tech"],
-  funFact: "I debug with console.log and I'm not ashamed 😄",
-  reachMe: "preetik92002@gmail.com"
+  role:     "AI Engineer",
+  focus:    ["Deep Learning", "Machine Learning", "LLMs", "Computer Vision"],
+  models:   ["YOLOv8", "Qwen2.5 + QLoRA", "RAG + agents"],
+  tools:    ["PyTorch", "TensorFlow", "scikit-learn", "LangGraph"],
+  shipWith: ["FastAPI", "Streamlit", "React", "AWS"],
+  funFact:  "I debug with print() and I'm not ashamed 😄",
 };
 ```
 
-- 🔭 **Working on:** health-tech, AI agents and tools that help students learn
-- 🌱 **Learning:** system design, AWS and agent workflows
-- 💬 **Ask me about:** JavaScript, React, Python or anything tech
-- 📫 **Reach me:** [preetik92002@gmail.com](mailto:preetik92002@gmail.com)
+</td>
+<td width="45%" valign="top">
 
----
+🧠 &nbsp;**Now:** LLM fine-tuning and AI agents<br/><br/>
+🌱 &nbsp;**Learning:** MLOps and AWS Bedrock<br/><br/>
+💬 &nbsp;**Ask me:** DL, ML, CV, RAG<br/><br/>
+📫 &nbsp;**Mail:** [preetik92002@gmail.com](mailto:preetik92002@gmail.com)
 
-## 🚀 Featured Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🩺 <a href="https://github.com/preetik92002-tech/medical">MedSono</a></h3>
-      <p>Live, labelled anatomy for MBBS students. Your own hand is the textbook. Runs in any browser, offline and free.</p>
-      <p><img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white" /> <img src="https://img.shields.io/badge/three.js-000000?logo=threedotjs&logoColor=white" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" /></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🐟 <a href="https://github.com/preetik92002-tech/fish_doctor">Fish Doctor</a></h3>
-      <p>Watches an aquarium video, finds and follows every fish, and flags signs of disease or strange behaviour.</p>
-      <p><img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/YOLOv8-111F68" /> <img src="https://img.shields.io/badge/ByteTrack-444" /> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white" /></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🌸 <a href="https://github.com/preetik92002-tech/preetsakhi">PreetSakhi</a></h3>
-      <p>A women-centric healthcare platform: a safe, private space for health guidance, with secure login and a responsive UI.</p>
-      <p><img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" /> <img src="https://img.shields.io/badge/Supabase-3ECF8E?logo=supabase&logoColor=white" /></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📚 <a href="https://github.com/preetik92002-tech/repo_tutor">Repo Tutor</a></h3>
-      <p>Turns any public GitHub repo into a short guided course with lessons, code excerpts, quizzes and saved progress, in English or Hinglish.</p>
-      <p><img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" /> <img src="https://img.shields.io/badge/Ollama-000000?logo=ollama&logoColor=white" /></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🛡️ <a href="https://github.com/preetik92002-tech/llm-finetune-cyber">cyber-slm</a></h3>
-      <p>Fine-tunes a small language model (Qwen2.5-0.5B, 4-bit QLoRA) to predict CVE severity and name the matching MITRE ATT&amp;CK technique.</p>
-      <p><img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/QLoRA-7c3aed" /> <img src="https://img.shields.io/badge/Colab-F9AB00?logo=googlecolab&logoColor=white" /></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🛒 <a href="https://github.com/preetik92002-tech/amazon-shopping-copilot">Amazon Shopping Copilot</a></h3>
-      <p>An agentic shopping assistant over Amazon Reviews 2023 and ESCI, planned with LangGraph, AWS Bedrock and OpenSearch. <i>In progress.</i></p>
-      <p><img src="https://img.shields.io/badge/LangGraph-1C3C3C" /> <img src="https://img.shields.io/badge/AWS%20Bedrock-FF9900?logo=amazonaws&logoColor=white" /> <img src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white" /></p>
-    </td>
-  </tr>
+</td>
+</tr>
 </table>
 
-### 🗂️ More to explore
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7c3aed,100:22d3ee&height=3&section=header" width="100%" />
 
-| Project | Stack |
-| :--- | :---: |
-| [apki-suraksha](https://github.com/preetik92002-tech/apki-suraksha) | Flutter / Python |
-| [security_app](https://github.com/preetik92002-tech/security_app) | Security |
-| [lang_graph](https://github.com/preetik92002-tech/lang_graph) | LangGraph |
-| [aws-community-manager](https://github.com/preetik92002-tech/aws-community-manager) | AWS |
-| [coffee_shop](https://github.com/preetik92002-tech/coffee_shop) | Python |
-| [Deep_learning](https://github.com/preetik92002-tech/Deep_learning) · [machine-learning](https://github.com/preetik92002-tech/machine-learning) | Jupyter |
-| [HACKCULT-2026](https://github.com/preetik92002-tech/HACKCULT-2026) | Hackathon |
---- | :--- | :---: |
-| [apki-suraksha](https://github.com/preetik92002-tech/apki-suraksha) | Safety-focused mobile app | Flutter |
-| [security_app](https://github.com/preetik92002-tech/security_app) | Security app experiments | Makefile |
-| [lang_graph](https://github.com/preetik92002-tech/lang_graph) | LangGraph agent workflows | Python |
-| [aws-community-manager](https://github.com/preetik92002-tech/aws-community-manager) | AWS community tooling | AWS |
-| [coffee_shop](https://github.com/preetik92002-tech/coffee_shop) | Coffee shop app | Python |
-| [Deep_learning](https://github.com/preetik92002-tech/Deep_learning) · [machine-learning](https://github.com/preetik92002-tech/machine-learning) | Learning notebooks | Jupyter |
-| [HACKCULT-2026](https://github.com/preetik92002-tech/HACKCULT-2026) | Hackathon work | — |
-
----
-
-## 🛠 Tech Universe
+## 📌 Pinned Projects
 
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,mongodb,python,fastapi,flutter,aws,supabase,git,github,vscode&perline=9&theme=dark" alt="skills" />
-  </a>
+  <a href="https://github.com/preetik92002-tech/medical"><img src="./assets/medsono.svg" width="49%" alt="MedSono" /></a>
+  <a href="https://github.com/preetik92002-tech/fish_doctor"><img src="./assets/fish-doctor.svg" width="49%" alt="Fish Doctor" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/preetik92002-tech/llm-finetune-cyber"><img src="./assets/cyber-slm.svg" width="49%" alt="cyber-slm" /></a>
+  <a href="https://github.com/preetik92002-tech/amazon-shopping-copilot"><img src="./assets/shopping-copilot.svg" width="49%" alt="Shopping Copilot" /></a>
 </p>
 
-<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7c3aed,100:22d3ee&height=3&section=header" width="100%" />
 
-| 🎨 Frontend | ⚙ Backend & DB | 🤖 AI / ML | ☁ Cloud & Tools |
-| :---: | :---: | :---: | :---: |
-| HTML · CSS | Node.js · Express | Python | AWS (learning) |
-| JavaScript · TypeScript | FastAPI | LangGraph | Git · GitHub |
-| React · Next.js · Flutter | MongoDB · Supabase | YOLOv8 · QLoRA | VS Code |
-
-</div>
-
----
-
-## 🌌 My Contribution Galaxy (3D)
+## 🛠 Tech Stack
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/preetik92002-tech/preetik92002-tech/main/profile-3d-contrib/profile-night-view.svg" width="100%" alt="3D contribution graph" />
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,anaconda&theme=dark" /><br/>
+  <img src="https://skillicons.dev/icons?i=fastapi,aws,docker,react,ts,nodejs,git,github,vscode&theme=dark" />
 </p>
 
-## 🐍 Snake Eating My Commits
+<p align="center">
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/Ultralytics%20YOLO-111F68?style=flat-square" />
+  <img src="https://img.shields.io/badge/QLoRA-7c3aed?style=flat-square" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
+  <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" />
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7c3aed,100:22d3ee&height=3&section=header" width="100%" />
+
+## 📈 GitHub Pulse
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=preetik92002-tech&show_icons=true&hide_border=true&bg_color=0f0c29&title_color=c4b5fd&icon_color=22d3ee&text_color=e0e7ff&ring_color=7c3aed&border_radius=16" alt="stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=preetik92002-tech&layout=compact&hide_border=true&bg_color=0f0c29&title_color=c4b5fd&text_color=e0e7ff&border_radius=16" alt="languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=preetik92002-tech&hide_border=true&background=0f0c29&ring=7c3aed&fire=22d3ee&currStreakLabel=c4b5fd&sideLabels=c4b5fd&currStreakNum=ffffff&sideNums=ffffff&dates=a5b4fc&border_radius=16" alt="streak" />
+</p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/preetik92002-tech/preetik92002-tech/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/preetik92002-tech/preetik92002-tech/output/github-snake.svg" />
-    <img alt="snake" src="https://raw.githubusercontent.com/preetik92002-tech/preetik92002-tech/output/github-snake-dark.svg" />
+    <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/preetik92002-tech/preetik92002-tech/output/github-snake.svg" width="100%" />
   </picture>
 </p>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7c3aed,100:22d3ee&height=3&section=header" width="100%" />
 
-## 📊 GitHub Stats
+## 💌 Say Hello
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=preetik92002-tech&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0c29" alt="stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=preetik92002-tech&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f0c29" alt="top langs" />
+  <a href="https://www.linkedin.com/in/preeti-kumari-7900bb274/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:preetik92002@gmail.com"><img src="https://img.shields.io/badge/Gmail-Write%20to%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://github.com/preetik92002-tech"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=preetik92002-tech&theme=tokyonight&hide_border=true&background=0f0c29" alt="streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=preetik92002-tech&theme=tokyo-night&hide_border=true&bg_color=0f0c29&area=true" width="100%" alt="activity graph" />
-</p>
-
----
-
-## 🏆 Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=preetik92002-tech&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" alt="trophies" />
-</p>
-
----
-
-## 🤝 Let's Connect
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/preeti-kumari-7900bb274/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:preetik92002@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Email%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://github.com/preetik92002-tech" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" width="100%" alt="footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,25:7c3aed,60:302b63,100:0f0c29&height=130&section=footer" width="100%" />
 </p>
